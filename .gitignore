@@ -1,0 +1,6 @@
+.Rproj.user/
+source-data/combined_annual_avg_clean.qmd
+source-data/china_railway_log_weights.gal
+source-data/china_railway_log.geojson
+source-data/combined_annual_avg_clean.geojson
+.DS_Store
